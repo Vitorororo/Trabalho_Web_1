@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGAÇÃO -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="paginaInicial.html">Campos do Jordão</a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="paginaInicial.html">Início</a></li>
+            <li><a href="pontosTuristicos.html">Pontos turísticos</a></li>
+            <li><a href="naturezaParques.html">Natureza e parques</a></li>
+            <li><a href="hoteis.html">Hotéis</a></li>
+            <li><a href="gastronomia.html">Gastronomia</a></li>
+            <li><a href="sobre.html" class="ativo">Sobre a cidade</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner-historia">
+
+        <h1>História de Campos do Jordão</h1>
+
+        <p>
+            Conheça a trajetória e as transformações de uma das cidades mais famosas da Serra da Mantiqueira.
+        </p>
+
+    </section>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- ORIGEM -->
+        <section class="secao-historia">
+
+            <h1>Origem da Cidade</h1>
+
+            <img src="imagens/campos-velha.jpg" alt="Campos do Jordão Antiga">
+
+            <p>
+                Campos do Jordão tem sua história ligada à ocupação das terras da Serra da Mantiqueira.
+                Sua fundação oficial aconteceu em 29 de abril de 1874.
+            </p>
+
+        </section>
+
+        <!-- DESENVOLVIMENTO -->
+        <section class="secao-historia">
+
+            <h1>O desenvolvimento da cidade</h1>
+
+            <img src="imagens/estradaFerro.jpeg" alt="Estrada de Ferro Campos do Jordão">
+
+            <p>
+                No início do século XX, a cidade ficou conhecida pelo clima de montanha e pelo tratamento de doenças
+                respiratórias. A construção da Estrada de Ferro facilitou o acesso à região. Campos do Jordão evoluiu
+                para um polo turístico na Serra da Mantiqueira, hoje o município mais alto do Brasil
+            </p>
+
+        </section>
+
+        <!-- LINHA DO TEMPO -->
+        <section class="linha-tempo">
+
+            <h1>Campos do Jordão ao longo dos anos</h1>
+
+            <p>Selecione um ano para conhecer os acontecimentos.</p>
+
+            <div class="anos">
+
+                <button onclick="mostrarAno(1874)">1874</button>
+                <button onclick="mostrarAno(1914)">1914</button>
+                <button onclick="mostrarAno(1934)">1934</button>
+                <button onclick="mostrarAno(1964)">1964</button>
+                <button onclick="mostrarAno(1970)">1970</button>
+
+            </div>
+
+            <div id="informacao">
+
+                <h2>Selecione um ano</h2>
+
+                <p>
+                    Clique em um dos anos para descobrir o que aconteceu.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ARQUITETURA -->
+        <section class="secao-historia">
+
+            <h1>A influência europeia</h1>
+
+            <img src="imagens/arquiteturaCampos.webp" alt="Arquitetura de influência europeia">
+
+            <p>
+                A arquitetura da cidade recebeu influência de construções europeias, especialmente dos estilos
+                encontrados nas regiões alpinas. Essa característica contribuiu para o apelido de Suíça Brasileira.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script>
+        function mostrarAno(ano) {
+
+            let titulo = "";
+            let descricao = "";
+
+            if (ano === 1874) {
+                titulo = "Fundação da cidade";
+                descricao = "Em 1874, começou a formação do povoado que daria origem a Campos do Jordão.";
+            }
+
+            else if (ano === 1914) {
+                titulo = "Estrada de Ferro";
+                descricao = "Foi inaugurada a Estrada de Ferro Campos do Jordão, facilitando o acesso à região.";
+            }
+
+            else if (ano === 1934) {
+                titulo = "Emancipação";
+                descricao = "Campos do Jordão conquistou sua autonomia municipal.";
+            }
+
+            else if (ano === 1964) {
+                titulo = "Palácio Boa Vista";
+                descricao = "O Palácio Boa Vista foi inaugurado e passou a abrigar um importante acervo artístico.";
+            }
+
+            else if (ano === 1970) {
+                titulo = "Festival de Inverno";
+                descricao = "A cidade recebeu a primeira edição do Festival de Inverno.";
+            }
+
+            document.getElementById("informacao").innerHTML = `
+        <h3>${titulo}</h3>
+        <p>${descricao}</p>
+    `;
+
+        }
+    </script>
+
+</body>
+
+</html>

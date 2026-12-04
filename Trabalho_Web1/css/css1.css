@@ -1,0 +1,316 @@
+/* ===================================
+   PÁGINA INÍCIAL
+=================================== */
+
+/* Estilização da barra de navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: white;
+    border-bottom: 2px solid #dce8dc;
+}
+
+/* Logo do site */
+.logo a {
+    text-decoration: none;
+    color: #246b3c;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Links da navegação */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #356b45;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.nav-links a:hover {
+    color: #79a982;
+}
+
+/* Página atualmente selecionada */
+.nav-links a.ativo {
+    color: #1e5631;
+    font-weight: bold;
+    border-bottom: 2px solid #1e5631;
+    padding-bottom: 5px;
+}
+
+
+/* Conteúdo principal */
+.conteudo-principal {
+    width: 100%;
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+/* Apresentação principal */
+.apresentacao {
+    text-align: center;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* Título */
+.apresentacao h1 {
+    color: #246b3c;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+/* Descrição */
+.apresentacao p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+/* Área da imagem */
+.imagem-principal {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Imagem panorâmica */
+.imagem-principal img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Crédito da imagem */
+.imagem-principal small {
+    display: block;
+    text-align: right;
+    color: #888;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* ===================================
+   PÁGINA DE PONTOS TURÍSTICOS
+=================================== */
+
+/* Conteúdo principal */
+.pagina-pontos {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 55px 24px 70px;
+    box-sizing: border-box;
+}
+
+/* Cabeçalho da página */
+.cabecalho-pontos {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 45px;
+}
+
+/* Pequeno subtítulo */
+.etiqueta-pontos {
+    color: #79a982;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Título principal */
+.cabecalho-pontos h1 {
+    color: #246b3c;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+/* Descrição */
+.cabecalho-pontos p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* Organização dos cartões */
+.grade-atracoes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+
+/* Cartão individual */
+.card-atracao {
+    background-color: white;
+    border: 1px solid #e2e9e2;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Efeito ao passar o mouse */
+.card-atracao:hover {
+    transform: translateY(-4px);
+    border-color: #a6c5aa;
+}
+
+
+/* Imagens dos cartões */
+.card-atracao img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+
+/* Informações dos cartões */
+.info-atracao {
+    padding: 22px;
+    flex: 1;
+}
+
+/* Categoria */
+.categoria-card {
+    color: #60916b;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Nome da atração */
+.info-atracao h2 {
+    color: #246b3c;
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+/* Descrição da atração */
+.info-atracao p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Link de informações */
+.info-atracao a {
+    color: #246b3c;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.info-atracao a:hover {
+    color: #79a982;
+}
+
+
+/* Aviso de visitação */
+.aviso-pontos {
+    margin-top: 50px;
+    padding: 25px;
+    border-top: 1px solid #dce8dc;
+    text-align: center;
+}
+
+.aviso-pontos h2 {
+    color: #246b3c;
+    font-size: 21px;
+}
+
+.aviso-pontos p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Estilização da tabela */
+.tabela-ranking {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabela-ranking th,
+.tabela-ranking td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.tabela-ranking th {
+    background-color: #795548;
+    color: white;
+}
+
+.tabela-ranking img {
+    width: 130px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.tabela-ranking tbody tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+.tabela-ranking a {
+    color: #795548;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+    .tabela-ranking {
+        font-size: 12px;
+    }
+
+    .tabela-ranking img {
+        width: 85px;
+        height: 65px;
+    }
+
+    .tabela-ranking th,
+    .tabela-ranking td {
+        padding: 6px;
+    }
+}
+
+/* Adaptação para telas menores */
+@media (max-width: 700px) {
+
+    .grade-atracoes {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecalho-pontos h1 {
+        font-size: 28px;
+    }
+
+}
