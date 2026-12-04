@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gastronomia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/temaEscuro.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGAÇÃO -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="paginaInicial.html">Campos do Jordão</a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="paginaInicial.html">Início</a></li>
+            <li><a href="pontosTuristicos.html">Pontos turísticos</a></li>
+            <li><a href="parques.html">Natureza e parques</a></li>
+            <li><a href="hoteis.html">Hotéis</a></li>
+            <li><a href="gastronomia.html" class="ativo">Gastronomia</a></li>
+            <li><a href="sobre.html">Sobre a cidade</a></li>
+            <li><a href="sugestao.html">Sugestão</a></li>
+        </ul>
+        <!-- Botão de modo escuro -->
+        <button id="botaoTema" class="botao-tema"
+                type="button" aria-label="Ativar modo escuro"
+                title="Alternar tema">
+            🌙
+        </button>
+
+    </nav>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner-gastronomia">
+
+        <h1>Gastronomia de Campos do Jordão</h1>
+
+        <p>
+            Conhecendo os sabores, pratos e tradições gastronômicas da Serra da Mantiqueira.
+        </p>
+
+    </section>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- INTRODUÇÃO -->
+        <section class="introducao-gastronomia">
+
+            <h1>Sabores da Cidade</h1>
+
+            <p>
+                A gastronomia de Campos do Jordão combina ingredientes regionais com influências de diferentes culturas,
+                principalmente europeias. A cidade é conhecida por seus restaurantes, cafeterias e chocolaterias.
+            </p>
+
+        </section>
+
+        <!-- CARDS DAS COMIDAS -->
+        <section class="gastronomia">
+
+            <h1>Principais Sabores</h1>
+
+            <div class="conteiner-cards">
+
+                <!-- TRUTA -->
+                <div class="card">
+                    <img src="imagens/truta.jpg" alt="Prato de truta">
+
+
+                    <h2>Truta</h2>
+
+                    <p>
+                        Um dos ingrefientes mais associados à gastronomia regional.
+                    </p>
+
+                    <button onclick="expandirCard(0)">Saiba mais</button>
+
+                    <div class="detalhes" id="detalhe-0">
+                        <p>
+                            A truta é encontrada em diversos restaurantes da região e pode ser preparada grelhada,
+                            assada ou acompanhada de molhos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <img src="imagens/fondue.webp" alt="Fondue de chocolate">
+
+                    <h2>Fondue</h2>
+
+                    <p>
+                        Uma experiência gastronômica muito procurada no inverno.
+                    </p>
+
+                    <button onclick="expandirCard(1)">Saiba mais</button>
+
+                    <div class="detalhes" id="detalhe-1">
+
+                        <p>
+                            O fondue possui versões de queijo, carne e chocolate, sendo uma das experiências mais conhecidas da cidade.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHOCOLATE -->
+                <div class="card">
+
+                    <img src="imagens/chocolate.jpg" alt="Chocolates artesanais">
+
+                    <h2>Chocolate artesanal</h2>
+
+                    <p>
+                        Uma das opções mais procuradas pelos visitantes.
+                    </p>
+
+                    <button onclick="expandirCard(2)">Saiba mais</button>
+
+                    <div class="detalhes" id="detalhe-2">
+
+                        <p>
+                            As chocolaterias oferecem bombons, trufas e diferentes tipos de sobremesas.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PINHÃO -->
+                <div class="card">
+
+                    <img src="imagens/pinhao.jpg" alt="Pinhão">
+
+                    <h2>Pinhão</h2>
+
+                    <p>
+                        Ingrediente tradicional da região da Serra da Mantiqueira.
+                    </p>
+
+                    <button onclick="expandirCard(3)">Saiba mais</button>
+
+                    <div class="detalhes" id="detalhe-3">
+
+                        <p>
+                            O pinhão é utilizado em diversas
+                            receitas, como risotos, farofas
+                            e acompanhamentos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAFÉS -->
+                <div class="card">
+
+                    <img src="imagens/cafe.jpg" alt="Cafés">
+
+                    <h2>Cafés e confeitaria</h2>
+
+                    <p>
+                        Cafeterias e doces fazem parte da experiência turística.
+                    </p>
+
+                    <button onclick="expandirCard(4)">Saiba mais</button>
+
+                    <div class="detalhes" id="detalhe-4">
+
+                        <p>
+                            A cidade possui cafeterias que oferecem cafés, bolos, tortas e opções para o chá da tarde.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FESTAS -->
+        <section class="festas">
+
+            <h1>Tradições Gastronômicas</h1>
+
+            <div class="festa-item">
+
+                <h2>Festa da Maçã</h2>
+
+                <p>
+                    Evento tradicional que ajudou a divulgar a produção de frutas da região.
+                </p>
+
+            </div>
+
+            <div class="festa-item">
+
+                <h2>Festa do Pinhão</h2>
+
+                <p>
+                    Celebração relacionada à cultura regional e às receitas preparadas com pinhão.
+                </p>
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="js/tema.js"></script>
+
+</body>
+
+</html>

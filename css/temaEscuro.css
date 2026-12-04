@@ -1,0 +1,129 @@
+/* Botão de modo escuro */
+.botao-tema {
+    background-color: white;
+    color: #246b3c;
+    border: 1px solid #dce8dc;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-tema:hover {
+    background-color: #eef5ee;
+}
+
+/* Fundo geral */
+body.tema-escuro {
+    background-color: #151c17;
+    color: #e5eee7;
+}
+
+/* Barra de navegação */
+body.tema-escuro .navbar {
+    background-color: #202c23;
+    border-bottom-color: #394c3d;
+}
+
+body.tema-escuro .logo a,
+body.tema-escuro .nav-links a {
+    color: #c3dfc9;
+}
+
+/* Cartões e áreas de conteúdo */
+body.tema-escuro .card,
+body.tema-escuro .card-atracao,
+body.tema-escuro .info-atracao,
+body.tema-escuro .festa-item,
+body.tema-escuro .detalhes,
+body.tema-escuro .introducao-gastronomia,
+body.tema-escuro .gastronomia,
+body.tema-escuro .festas,
+body.tema-escuro .ranking-hoteis,
+body.tema-escuro .tabela-ranking,
+body.tema-escuro .secao-historia,
+body.tema-escuro .linha-tempo,
+body.tema-escuro #informacao,
+body.tema-escuro .aviso-pontos {
+    background-color: #202c23;
+    border-color: #394c3d;
+}
+
+/* Textos */
+body.tema-escuro h1,
+body.tema-escuro h2,
+body.tema-escuro h3 {
+    color: #a9d1b1;
+}
+
+body.tema-escuro p,
+body.tema-escuro td,
+body.tema-escuro th,
+body.tema-escuro small {
+    color: #d0dcd2;
+}
+
+/* Links */
+body.tema-escuro a {
+    color: #a9d1b1;
+}
+
+/* Tabelas */
+body.tema-escuro th {
+    background-color: #304534;
+}
+
+/* Campos de formulário */
+body.tema-escuro input,
+body.tema-escuro select,
+body.tema-escuro textarea {
+    background-color: #26372b;
+    color: white;
+    border: 1px solid #536b57;
+}
+
+/* Botão no modo escuro */
+body.tema-escuro .botao-tema {
+    background-color: #304534;
+    color: white;
+    border-color: #536b57;
+}
+
+/* Correção da tabela no modo escuro */
+body.tema-escuro .tabela-ranking tbody tr,
+body.tema-escuro .tabela-ranking tbody tr:nth-child(even),
+body.tema-escuro .tabela-ranking tbody tr:nth-child(odd) {
+    background-color: #202c23 !important;
+}
+
+body.tema-escuro .tabela-ranking td {
+    background-color: #202c23 !important;
+    color: #e5eee7 !important;
+    border-color: #536b57;
+}
+
+body.tema-escuro .tabela-ranking th {
+    background-color: #304534 !important;
+    color: #e5eee7 !important;
+}
+
+body.tema-escuro .tabela-ranking a {
+    color: #a9d8b2 !important;
+}
+
+/* Correção da linha do tempo no modo escuro */
+body.tema-escuro .linha-tempo #informacao {
+    background-color: #26372b !important;
+    border-color: #536b57;
+    color: #e5eee7 !important;
+}
+
+body.tema-escuro .linha-tempo #informacao h2,
+body.tema-escuro .linha-tempo #informacao h3 {
+    color: #b8dfc0 !important;
+}
+
+body.tema-escuro .linha-tempo #informacao p {
+    color: #e0eae2 !important;
+}

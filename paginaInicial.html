@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial</title>
+    <link rel="stylesheet" href="css/css1.css">
+    <link rel="stylesheet" href="css/temaEscuro.css">
+</head>
+
+<body>
+
+    <!-- Barra de navegação principal -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="paginaInicial.html">Campos do Jordão</a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="paginaInicial.html" class="ativo">Início</a></li>
+            <li><a href="pontosTuristicos.html">Pontos turísticos</a></li>
+            <li><a href="naturezaParques.html">Natureza e parques</a></li>
+            <li><a href="hoteis.html">Hotéis</a></li>
+            <li><a href="gastronomia.html">Gastronomia</a></li>
+            <li><a href="sobre.html">Sobre a cidade</a></li>
+            <li><a href="sugestao.html">Sugestão</a></li>
+        </ul>
+        <!-- Botão de modo escuro -->
+        <button id="botaoTema" class="botao-tema"
+                type="button" aria-label="Ativar modo escuro"
+                title="Alternar tema">
+            🌙
+        </button>
+    </nav>
+
+    <!-- Conteúdo principal da página inicial -->
+    <main class="conteudo-principal">
+
+        <section class="apresentacao">
+            <h1>Guia geral sobre Campos do Jordão</h1>
+
+            <p>
+                Descubra os principais encantos de Campos do Jordão.
+                Conheça seus pontos turísticos, parques, hotéis,
+                gastronomia e tudo o que a cidade tem a oferecer.
+            </p>
+
+            <!-- Imagem principal da cidade -->
+            <!-- Imagem panorâmica de Campos do Jordão -->
+            <div class="imagem-principal">
+                <img src="imagens/camposDoJordao.jpg" alt="Vista panorâmica de Campos do Jordão">
+
+                <small>Foto: Rodrigo Soldon / Wikimedia Commons (CC BY 2.0)</small>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/tema.js"></script>
+</body>
+
+</html>
